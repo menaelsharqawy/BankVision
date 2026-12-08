@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BankVision | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">B</div>
+
+                <div>
+                    <h2>BankVision</h2>
+                    <span>Intelligence Platform</span>
+                </div>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav class="sidebar-menu">
+
+                <a href="index.html" class="menu-item active">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="pages/customers.html" class="menu-item">
+                    <span>♙</span>
+                    Customers
+                </a>
+
+                <a href="pages/predict.html" class="menu-item">
+                    <span>✦</span>
+                    New Prediction
+                </a>
+
+                <a href="pages/history.html" class="menu-item">
+                    <span>◷</span>
+                    Prediction History
+                </a>
+
+                <a href="pages/analytics.html" class="menu-item">
+                    <span>▥</span>
+                    Model Analytics
+                </a>
+
+            </nav>
+
+            <p class="menu-title">OTHER</p>
+
+            <nav class="sidebar-menu">
+
+                <a href="pages/about.html" class="menu-item">
+                    <span>ⓘ</span>
+                    About Project
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="support-card">
+                    <h4>Need Help?</h4>
+                    <p>Learn more about BankVision.</p>
+                    <a href="pages/about.html">Learn More →</a>
+                </div>
+
+                <div class="sidebar-footer">
+                    BankVision © 2026
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div class="page-heading">
+                    <h2>Dashboard</h2>
+                    <p>Welcome back! Here's your project overview.</p>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <div class="search-box">
+                        <span>⌕</span>
+                        <input type="text" placeholder="Search anything...">
+                    </div>
+
+                    <button class="notification-btn">♧</button>
+
+                    <div class="profile">
+                        <div class="profile-avatar">AD</div>
+
+                        <div class="profile-info">
+                            <h4>Admin User</h4>
+                            <span>Administrator</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+
+                <div class="welcome-content">
+
+                    <span class="welcome-label">
+                        BANKING INTELLIGENCE
+                    </span>
+
+                    <h1>Welcome to BankVision</h1>
+
+                    <p>
+                        Make smarter banking decisions with Machine Learning.
+                        Analyze customer data and predict term deposit subscriptions.
+                    </p>
+
+                    <a href="pages/predict.html" class="primary-btn">
+                        + New Prediction
+                    </a>
+
+                </div>
+
+                <div class="welcome-decoration">
+                    <div class="decoration-circle circle-one"></div>
+                    <div class="decoration-circle circle-two"></div>
+                    <div class="decoration-text">AI</div>
+                </div>
+
+            </section>
+
+            <!-- Overview -->
+            <section class="section-container">
+
+                <div class="section-header">
+
+                    <div>
+                        <h2>Overview</h2>
+                        <p>Your project statistics at a glance</p>
+                    </div>
+
+                    <span class="period-label">All Time</span>
+
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+                            <div class="stat-icon blue">▤</div>
+                            <span class="stat-tag">Dataset</span>
+                        </div>
+
+                        <h3>11,162</h3>
+                        <p>Total Customers</p>
+
+                        <div class="stat-bottom">
+                            Dataset Records
+                        </div>
+
+                    </div>
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+                            <div class="stat-icon green">✓</div>
+                            <span class="stat-tag">ML Model</span>
+                        </div>
+
+                        <h3>84.10%</h3>
+                        <p>Best Model Accuracy</p>
+
+                        <div class="stat-bottom">
+                            Random Forest
+                        </div>
+
+                    </div>
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+                            <div class="stat-icon purple">✦</div>
+                            <span class="stat-tag">Prediction</span>
+                        </div>
+
+                        <h3>--</h3>
+                        <p>Total Predictions</p>
+
+                        <div class="stat-bottom">
+                            Waiting for model connection
+                        </div>
+
+                    </div>
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+                            <div class="stat-icon orange">◉</div>
+                            <span class="stat-tag">System</span>
+                        </div>
+
+                        <h3 class="status-text">Demo</h3>
+                        <p>System Status</p>
+
+                        <div class="stat-bottom">
+                            ML integration pending
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Charts -->
+            <section class="charts-grid">
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+                        <div>
+                            <h3>Customer Distribution</h3>
+                            <p>Deposit subscription overview</p>
+                        </div>
+
+                        <span class="chart-badge">Dataset</span>
+                    </div>
+
+                    <div class="chart-wrapper">
+                        <canvas id="customerChart"></canvas>
+                    </div>
+
+                </div>
+
+                <div class="chart-card">
+
+                    <div class="chart-header">
+                        <div>
+                            <h3>Model Performance</h3>
+                            <p>Accuracy comparison</p>
+                        </div>
+
+                        <span class="chart-badge">ML Models</span>
+                    </div>
+
+                    <div class="chart-wrapper">
+                        <canvas id="modelChart"></canvas>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Recent Predictions -->
+            <section class="table-card">
+
+                <div class="table-header">
+
+                    <div>
+                        <h3>Recent Predictions</h3>
+                        <p>Latest customer prediction activity</p>
+                    </div>
+
+                    <a href="pages/history.html" class="view-all">
+                        View History →
+                    </a>
+
+                </div>
+
+                <div class="table-responsive">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Customer ID</th>
+                                <th>Age</th>
+                                <th>Job</th>
+                                <th>Balance</th>
+                                <th>Prediction</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="recentPredictions">
+
+                            <tr>
+                                <td colspan="6">
+                                    No real predictions yet.
+                                    Connect the ML model to display results.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="table-note">
+                    Real prediction results will appear here after ML integration.
+                </div>
+
+            </section>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+
+                <p>© 2026 BankVision. All rights reserved.</p>
+
+                <p>Powered by Machine Learning</p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

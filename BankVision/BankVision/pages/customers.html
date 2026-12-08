@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankVision | Customers</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">B</div>
+            <div><h2>BankVision</h2><span>Intelligence Platform</span></div>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+        <nav class="sidebar-menu">
+            <a href="../index.html" class="menu-item"><span>▦</span>Dashboard</a>
+            <a href="customers.html" class="menu-item active"><span>♙</span>Customers</a>
+            <a href="predict.html" class="menu-item"><span>✦</span>New Prediction</a>
+            <a href="history.html" class="menu-item"><span>◷</span>Prediction History</a>
+            <a href="analytics.html" class="menu-item"><span>▥</span>Model Analytics</a>
+        </nav>
+
+        <p class="menu-title">OTHER</p>
+        <nav class="sidebar-menu">
+            <a href="about.html" class="menu-item"><span>ⓘ</span>About Project</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="support-card">
+                <h4>Need Help?</h4>
+                <p>Learn more about BankVision.</p>
+                <a href="about.html">Learn More →</a>
+            </div>
+            <div class="sidebar-footer">BankVision © 2026</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="page-heading">
+                <h2>Customers</h2>
+                <p>Manage and explore customer information.</p>
+            </div>
+
+            <div class="topbar-actions">
+                <div class="profile">
+                    <div class="profile-avatar">AD</div>
+                    <div class="profile-info">
+                        <h4>Admin User</h4>
+                        <span>Administrator</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome-section small-welcome">
+            <div>
+                <span class="welcome-label">CUSTOMER MANAGEMENT</span>
+                <h1>Customer Overview</h1>
+                <p>Explore customer information and prepare records for machine learning predictions.</p>
+            </div>
+            <div class="welcome-decoration">
+                <div class="decoration-circle circle-one"></div>
+                <div class="decoration-circle circle-two"></div>
+                <div class="decoration-text">CRM</div>
+            </div>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">♙</div>
+                <h3>11,162</h3>
+                <p>Total Dataset Records</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <h3>5,289</h3>
+                <p>Subscribed Customers</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">◉</div>
+                <h3>5,873</h3>
+                <p>Not Subscribed Customers</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">▤</div>
+                <h3>16</h3>
+                <p>Input Features</p>
+            </div>
+
+        </section>
+
+        <section class="table-card">
+
+            <div class="table-header">
+                <div>
+                    <h3>Customer Records</h3>
+                    <p>Illustrative customer records for interface preview</p>
+                </div>
+                <a href="predict.html" class="primary-btn">+ New Prediction</a>
+            </div>
+
+            <div class="search-box customer-search">
+                <span>⌕</span>
+                <input type="text" id="customerSearch" placeholder="Search by job or marital status...">
+            </div>
+
+            <div class="table-responsive">
+                <table id="customersTable">
+                    <thead>
+                        <tr>
+                            <th>Customer ID</th>
+                            <th>Age</th>
+                            <th>Job</th>
+                            <th>Marital</th>
+                            <th>Education</th>
+                            <th>Balance</th>
+                            <th>Housing</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>BV-001</td><td>35</td><td>Management</td>
+                            <td>Married</td><td>Tertiary</td><td>2500</td><td>Yes</td>
+                        </tr>
+                        <tr>
+                            <td>BV-002</td><td>42</td><td>Technician</td>
+                            <td>Single</td><td>Secondary</td><td>4800</td><td>No</td>
+                        </tr>
+                        <tr>
+                            <td>BV-003</td><td>29</td><td>Student</td>
+                            <td>Single</td><td>Tertiary</td><td>1200</td><td>No</td>
+                        </tr>
+                        <tr>
+                            <td>BV-004</td><td>51</td><td>Admin</td>
+                            <td>Married</td><td>Secondary</td><td>3600</td><td>Yes</td>
+                        </tr>
+                        <tr>
+                            <td>BV-005</td><td>46</td><td>Services</td>
+                            <td>Divorced</td><td>Primary</td><td>900</td><td>No</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="table-note">Sample records only. Full dataset integration will be added through the backend.</p>
+
+        </section>
+
+        <footer class="main-footer">
+            <p>© 2026 BankVision. All rights reserved.</p>
+            <p>Powered by Machine Learning</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

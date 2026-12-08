@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankVision | New Prediction</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">B</div>
+            <div><h2>BankVision</h2><span>Intelligence Platform</span></div>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+        <nav class="sidebar-menu">
+            <a href="../index.html" class="menu-item"><span>▦</span>Dashboard</a>
+            <a href="customers.html" class="menu-item"><span>♙</span>Customers</a>
+            <a href="predict.html" class="menu-item active"><span>✦</span>New Prediction</a>
+            <a href="history.html" class="menu-item"><span>◷</span>Prediction History</a>
+            <a href="analytics.html" class="menu-item"><span>▥</span>Model Analytics</a>
+        </nav>
+
+        <p class="menu-title">OTHER</p>
+        <nav class="sidebar-menu">
+            <a href="about.html" class="menu-item"><span>ⓘ</span>About Project</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="support-card">
+                <h4>Need Help?</h4>
+                <p>Learn more about BankVision.</p>
+                <a href="about.html">Learn More →</a>
+            </div>
+            <div class="sidebar-footer">BankVision © 2026</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div class="page-heading">
+                <h2>New Prediction</h2>
+                <p>Enter customer information to prepare a prediction.</p>
+            </div>
+            <div class="profile">
+                <div class="profile-avatar">AD</div>
+                <div class="profile-info">
+                    <h4>Admin User</h4>
+                    <span>Administrator</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome-section small-welcome">
+            <div>
+                <span class="welcome-label">MACHINE LEARNING</span>
+                <h1>Predict Customer Subscription</h1>
+                <p>Provide customer and campaign details to estimate whether the customer will subscribe to a term deposit.</p>
+            </div>
+            <div class="welcome-decoration">
+                <div class="decoration-circle circle-one"></div>
+                <div class="decoration-circle circle-two"></div>
+                <div class="decoration-text">AI</div>
+            </div>
+        </section>
+
+        <form id="predictionForm" class="form-card">
+
+            <div class="form-section-heading">
+                <span>01</span>
+                <div>
+                    <h3>Personal Information</h3>
+                    <p>Basic information about the customer</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="18" max="100" required placeholder="Enter age">
+                </div>
+
+                <div class="form-group">
+                    <label for="job">Job</label>
+                    <select id="job" name="job" required>
+                        <option value="">Select job</option>
+                        <option>admin.</option>
+                        <option>blue-collar</option>
+                        <option>entrepreneur</option>
+                        <option>housemaid</option>
+                        <option>management</option>
+                        <option>retired</option>
+                        <option>self-employed</option>
+                        <option>services</option>
+                        <option>student</option>
+                        <option>technician</option>
+                        <option>unemployed</option>
+                        <option>unknown</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="marital">Marital Status</label>
+                    <select id="marital" name="marital" required>
+                        <option value="">Select status</option>
+                        <option>married</option>
+                        <option>single</option>
+                        <option>divorced</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="education">Education</label>
+                    <select id="education" name="education" required>
+                        <option value="">Select education</option>
+                        <option>primary</option>
+                        <option>secondary</option>
+                        <option>tertiary</option>
+                        <option>unknown</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-section-heading">
+                <span>02</span>
+                <div>
+                    <h3>Financial Information</h3>
+                    <p>Customer financial status</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="default">Credit in Default</label>
+                    <select id="default" name="default" required>
+                        <option value="">Select option</option>
+                        <option>yes</option>
+                        <option>no</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="balance">Account Balance</label>
+                    <input type="number" id="balance" name="balance" required placeholder="Enter balance">
+                </div>
+
+                <div class="form-group">
+                    <label for="housing">Housing Loan</label>
+                    <select id="housing" name="housing" required>
+                        <option value="">Select option</option>
+                        <option>yes</option>
+                        <option>no</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="loan">Personal Loan</label>
+                    <select id="loan" name="loan" required>
+                        <option value="">Select option</option>
+                        <option>yes</option>
+                        <option>no</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-section-heading">
+                <span>03</span>
+                <div>
+                    <h3>Campaign Information</h3>
+                    <p>Details of the marketing campaign</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="contact">Contact Type</label>
+                    <select id="contact" name="contact" required>
+                        <option value="">Select contact</option>
+                        <option>cellular</option>
+                        <option>telephone</option>
+                        <option>unknown</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="day">Last Contact Day</label>
+                    <input type="number" id="day" name="day" min="1" max="31" required placeholder="1 - 31">
+                </div>
+
+                <div class="form-group">
+                    <label for="month">Last Contact Month</label>
+                    <select id="month" name="month" required>
+                        <option value="">Select month</option>
+                        <option>jan</option><option>feb</option>
+                        <option>mar</option><option>apr</option>
+                        <option>may</option><option>jun</option>
+                        <option>jul</option><option>aug</option>
+                        <option>sep</option><option>oct</option>
+                        <option>nov</option><option>dec</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="duration">Call Duration (seconds)</label>
+                    <input type="number" id="duration" name="duration" min="0" required placeholder="Enter duration">
+                </div>
+
+                <div class="form-group">
+                    <label for="campaign">Campaign Contacts</label>
+                    <input type="number" id="campaign" name="campaign" min="1" required placeholder="Enter number">
+                </div>
+
+                <div class="form-group">
+                    <label for="pdays">Days Since Previous Contact</label>
+                    <input type="number" id="pdays" name="pdays" min="-1" required placeholder="-1 if not contacted">
+                </div>
+
+                <div class="form-group">
+                    <label for="previous">Previous Contacts</label>
+                    <input type="number" id="previous" name="previous" min="0" required placeholder="Enter number">
+                </div>
+
+                <div class="form-group">
+                    <label for="poutcome">Previous Campaign Result</label>
+                    <select id="poutcome" name="poutcome" required>
+                        <option value="">Select result</option>
+                        <option>failure</option>
+                        <option>other</option>
+                        <option>success</option>
+                        <option>unknown</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="reset" class="secondary-btn">Clear Form</button>
+                <button type="submit" class="primary-btn">Prepare Prediction →</button>
+            </div>
+
+            <p class="table-note">The prediction will be available after connecting the trained ML model.</p>
+
+        </form>
+
+        <footer class="main-footer">
+            <p>© 2026 BankVision. All rights reserved.</p>
+            <p>Powered by Machine Learning</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
