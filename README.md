@@ -152,10 +152,11 @@ The models are evaluated using:
 - Further testing and security validation are required before real banking deployment.
 
 ## 👥 Team Members
-Add the names of all project team members and their contributions here.
+Mena Mohamad 
+Arwa Majdy
+Tasneem Ahmad
+Mariam Elsayed
+Aya Ibrahim
 
-## 📸 Screenshots
-Application screenshots will be added here.
 
-## 📄 License
-Academic project developed for educational purposes.
+
